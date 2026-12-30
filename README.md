@@ -1,3 +1,5 @@
+![Umair Saeed — Full-Stack Developer](banner.svg)
+
 # Umair Saeed
 
 **Full-Stack Developer · Faisalabad, Pakistan · Remote**
@@ -10,11 +12,13 @@ I build websites, landing pages and web apps for small brands — clean, fast pa
 
 ## Featured live projects
 
-| Project | What it does | Live demo |
+| Project | What it does | Live |
 |---|---|---|
 | [umair-saeed-portfolio](https://github.com/whoisumair/umair-saeed-portfolio) | Personal portfolio: live work, skills and services | [Open](https://whoisumair.github.io/umair-saeed-portfolio/) |
 | [dog-care-calculators](https://github.com/whoisumair/dog-care-calculators) | Dog age, puppy adult-weight and food-calorie calculators with unit tests | [Open](https://whoisumair.github.io/dog-care-calculators/) |
 | [small-brand-enquiry-desk](https://github.com/whoisumair/small-brand-enquiry-desk) | Enquiry form, validation, status dashboard and Node.js API | [Open](https://whoisumair.github.io/small-brand-enquiry-desk/) |
+| [behtarfasal](https://github.com/whoisumair/behtarfasal) | BehtarFasal smart-farming project: live crop recommendations | [Open](https://whoisumair.github.io/behtarfasal/) |
+| [gym-genesis](https://github.com/whoisumair/gym-genesis) | Gym Genesis gym-management platform: members, plans and attendance | [Open](https://whoisumair.github.io/gym-genesis/) |
 
 ## Tech stack
 

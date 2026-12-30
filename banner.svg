@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-label="Umair Saeed — Full-Stack Developer. Websites that turn views into enquiries.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8ee"/>
+      <stop offset="1" stop-color="#ffe9d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="420" fill="url(#bg)"/>
+  <circle cx="1450" cy="-60" r="260" fill="#f97316" opacity="0.16"/>
+  <circle cx="1330" cy="430" r="190" fill="#17202a" opacity="0.08"/>
+  <rect x="90" y="86" width="72" height="10" rx="5" fill="#f97316"/>
+  <text x="90" y="168" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="76" font-weight="800" fill="#17202a">Umair Saeed</text>
+  <text x="92" y="226" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" font-weight="600" fill="#5b6672">Full-Stack Developer · React · Node.js · Python · WordPress · SEO</text>
+  <text x="92" y="296" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="40" font-weight="700" fill="#17202a">Websites that turn views into enquiries.</text>
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" font-weight="700">
+    <rect x="92" y="326" width="330" height="48" rx="24" fill="#17202a"/>
+    <text x="122" y="358" fill="#ffffff">39 SEO guides live</text>
+    <rect x="442" y="326" width="370" height="48" rx="24" fill="#ffffff" stroke="#f0e2cf"/>
+    <text x="472" y="358" fill="#17202a">5 live projects below</text>
+  </g>
+</svg>
